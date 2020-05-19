@@ -9,6 +9,7 @@ ItemsAdderの要素を取り除いて、minecraftバニラのアイテムで構�
 このエラーを修正するように作成者に連絡しないでください。  
 使用する場合は、Special edition - ia_gui.ymlをia_gui.ymlに名前変更してください。  
 これは正確にはエラーではありませんが、ファイルが設定されていないという警告なので、修正やバグについて作者に連絡しないでください。  
+
 English
 -
 Force Unicode font: It is also for solving the problem that the category title is wrong in the state of ON.  
@@ -18,6 +19,7 @@ Note: Error number 2 will only display the number of categories.
 Please do not contact the author to fix this error.  
 If you want to use it, rename Special edition-ia_gui.yml to ia_gui.yml.  
 This is not an error exactly, but a warning that the file is not set, so please do not contact the author for corrections or bugs.  
+
 ---
 1 - GUI error: can't find font_image. Check ia_gui.yml, attribute: settings.category_view.font_image.name  
 2 - GUI error: can't find font_image. Check ia_gui.yml, attribute: settings.categories_view.font_image.name

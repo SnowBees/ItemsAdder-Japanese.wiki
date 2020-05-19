@@ -1,13 +1,13 @@
 ![](https://i.gyazo.com/efde66e8269bcf252c45e744ccf219b0.png)
 
-Japanese
+Japanese  
 Unicode フォントを強制する: ON / Force Unicode Font　の状態でカテゴリータイトルがおかしくなる問題を解決するためのもです。  
 ItemsAdderの要素を取り除いて、minecraftバニラのアイテムで構成したファイルになります。  
 この ia_gui.yml を使用すると以下のコンソールでプラグインのエラーが出ますが問題ないはずです。  
 注意: 2番のエラーはカテゴリーの数だけ表示さます。  
 このエラーを修正するように作成者に連絡しないでください。  
 
-English 
+English   
 Force Unicode font: It is also for solving the problem that the category title is wrong in the state of ON.  
 The ItemsAdder element is deleted, it will be a file consisting of vanilla items of Minecraft.  
 If you use this ia_gui.yml, you will get a plugin error on the following console, but it should be fine.  

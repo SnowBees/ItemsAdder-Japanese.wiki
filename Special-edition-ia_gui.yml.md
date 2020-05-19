@@ -1,3 +1,4 @@
+![](https://i.gyazo.com/efde66e8269bcf252c45e744ccf219b0.png)
 
 Unicode フォントを強制する: ON / Force Unicode Font　の状態でカテゴリータイトルがおかしくなる問題を解決するためのもです。
 ItemsAdderの要素を取り除いて、minecraftバニラのアイテムで構成したファイルになります。
@@ -13,3 +14,5 @@ Please do not contact the author to fix this error.
 
 1 - GUI error: can't find font_image. Check ia_gui.yml, attribute: settings.category_view.font_image.name  
 2 - GUI error: can't find font_image. Check ia_gui.yml, attribute: settings.categories_view.font_image.name
+
+

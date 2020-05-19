@@ -12,6 +12,6 @@ Note: Error number 2 will only display the number of categories.
 Please do not contact the author to fix this error.
 
 -----------------------------------------------------------------------------------------------------------------
-1 - GUI error: can't find font_image. Check ia_gui.yml, attribute: settings.category_view.font_image.name
+1 - GUI error: can't find font_image. Check ia_gui.yml, attribute: settings.category_view.font_image.name  
 2 - GUI error: can't find font_image. Check ia_gui.yml, attribute: settings.categories_view.font_image.name
 -----------------------------------------------------------------------------------------------------------------

@@ -21,5 +21,5 @@ If you want to use it, rename Special edition-ia_gui.yml to ia_gui.yml.
 ---
 1 - GUI error: can't find font_image. Check ia_gui.yml, attribute: settings.category_view.font_image.name  
 2 - GUI error: can't find font_image. Check ia_gui.yml, attribute: settings.categories_view.font_image.name
-
-
+　　
+![Error](https://i.gyazo.com/0534b534d7ccd48e2ac075f93d0f34b2.png)

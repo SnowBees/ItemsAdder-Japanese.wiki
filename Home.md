@@ -1,4 +1,8 @@
 ItemsAdder-Japanese wikiへようこそ！  
 Welcome to the ItemsAdder-Japanese wiki!
 
+langフォルダーの中に enとjaの両方があります。
+I have both en and ja in the lang folder.
+[lang](https://github.com/SnowBees/ItemsAdder-Japanese/tree/master/lang)
+
 [Special edition - ia_gui.yml](https://github.com/SnowBees/ItemsAdder-Japanese/wiki/Special-edition-ia_gui.yml)
